@@ -355,31 +355,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 🏆 Hackathon Submission Details
-
-### Platforms
-- **Cypherpunk Hackathon**: Submitted via Colosseum platform
-- **Superteam Poland**: Registered on earn.superteam.fun
-
-### Track
-- **Mastercard Side Track**: Institutional DeFi Horizons - Bridging Traditional Institutions with Solana
-
-### Team
-- **Lead Developer**: Rahul Prasad
-- **Location**: Poland-based participant
-- **Focus**: Privacy-preserving institutional DeFi solutions
-
-### Demo
-- **Live Demo**: Arcium localnet with full confidential trading simulation
-- **Test Coverage**: 9/9 tests passing with encryption/decryption verification
-- **Build Status**: Successfully compiled with `arcium build`
-
-### Next Steps
-- Complete frontend interface for user demonstration
-- Prepare pitch presentation for judging panel
-- Explore Mastercard API integration for payment flows
-
----
 
 ## 📞 Contact
 

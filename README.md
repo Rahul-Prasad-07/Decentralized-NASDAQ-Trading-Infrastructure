@@ -1,7 +1,7 @@
-<h2 align="center">Institutional Confidential DeFi Settlement Layer</h2>
+<h2 align="center">Confidential Cross-Chain P2P Exchange</h2>
 
 <p align="center">
-  <strong>A compliant privacy framework for institutional stablecoin settlement and cross-border payments on Solana, bridging traditional finance with decentralized systems</strong>
+  <strong>Building Solana's Decentralized NASDAQ: Privacy-Preserving DeFi Trading Infrastructure</strong>
 </p>
 
 <p align="center">
@@ -9,42 +9,14 @@
   <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white" alt="Ethereum"/>
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Cypherpunk%20Hackathon-FF6B35?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cypherpunk Hackathon"/>
-  <img src="https://img.shields.io/badge/Mastercard%20Side%20Track-EB001B?style=for-the-badge&logo=mastercard&logoColor=white" alt="Mastercard Side Track"/>
+  <img src="https://img.shields.io/badge/DeFi_X_Chain-FF6B35?style=for-the-badge&logo=stakingfacilities&logoColor=white" alt="DeFi X Chain"/>
 </p>
-
----
-
-## 🏆 Cypherpunk Hackathon Submission - Mastercard Side Track
-
-**Institutional DeFi Horizons: Bridging Traditional Institutions with Solana**
-
-This project is submitted to the Cypherpunk Hackathon's Mastercard Side Track, focusing on "Institutional DeFi Horizons - Bridging Traditional Institutions with Solana". Our confidential cross-chain P2P exchange addresses the track's emphasis on compliant privacy frameworks, institutional stablecoin settlement, and cross-border payment solutions.
-
-### How Our Project Fits the Bounty
-
-- **Compliant Privacy Framework**: Our hybrid privacy model enables institutions to leverage blockchain while maintaining confidentiality of sensitive transaction data, complying with regulations like GDPR and banking secrecy laws. We preserve participant identities through MPC-based verification while keeping trade amounts public for regulatory transparency.
-
-- **Institutional Stablecoin Settlement Layer**: The exchange supports stablecoin transfers across chains, reducing settlement times and costs for institutional transfers using Solana-based stablecoins.
-
-- **Cross-Border Payment Solution**: Enables international transfers using stablecoins with reduced costs, fast settlement via Solana, and built-in privacy features for secure institutional transactions.
-
-- **Institutional Viability**: Designed for enterprise adoption with escrow protection, atomic swaps, and privacy-preserving identity verification - perfect for organizations managing digital assets securely.
-
-- **Only Possible On Solana**: Leverages Solana's high throughput and low fees for real-time cross-chain trading, combined with Arcium's MPC for privacy - a unique combination not available on other blockchains.
-
-- **Market Impact**: Opens DeFi to institutional players by solving the privacy-compliance dilemma, potentially driving mass adoption of blockchain in traditional finance.
-
-### Judging Criteria Alignment
-
-- **Institutional Viability**: Addresses specific institutional needs through privacy, compliance, and secure asset management.
-- **Only Possible On Solana**: Utilizes Solana's speed + Arcium's confidential computing for hybrid privacy.
-- **Market**: High potential impact on institutional blockchain adoption, especially for stablecoins and DeFi.
 
 ---
 
 ## 📋 Table of Contents
 - [🎯 Overview](#-overview)
+- [🏆 DeFi X Chain Bounty Fit](#-defi-x-chain-bounty-fit)
 - [🚨 The Problem](#-the-problem)
 - [💡 The Solution](#-the-solution)
 - [🏗️ Architecture](#️-architecture)
@@ -62,62 +34,74 @@ This project is submitted to the Cypherpunk Hackathon's Mastercard Side Track, f
 
 ## 🎯 Overview
 
-**Institutional Confidential DeFi Settlement Layer** is a revolutionary settlement system that enables institutions to conduct secure, compliant transfers using Solana-based stablecoins while maintaining confidentiality of sensitive transaction data. Built on Solana with Arcium MPC integration, it combines multi-party computation with escrow-based asset transfers to create the first institutional-grade privacy framework for DeFi.
+**Confidential Cross-Chain P2P Exchange** is a revolutionary decentralized exchange protocol that enables secure, trustless trading across blockchain networks while preserving participant privacy. Built on Solana with Arcium MPC integration, it combines the power of multi-party computation with escrow-based asset transfers to create the first hybrid-privacy P2P exchange.
 
 ### 🎯 Mission
-To bridge traditional institutions with Solana's DeFi ecosystem by providing a compliant privacy framework that enables secure stablecoin settlement and cross-border payments while meeting regulatory requirements.
+To democratize cross-chain trading by providing a secure, private, and censorship-resistant exchange that protects user identities while maintaining the transparency required for trustless trading.
 
-### 🏢 Institutional Focus
-Designed specifically for institutional adoption, this settlement layer offers:
-- Privacy-preserving identity verification for compliance
-- Escrow-protected stablecoin transfers for enterprise security
-- Cross-border payment solutions with reduced settlement times
-- Regulatory-compliant transparency with confidential operations
+---
+
+## 🏆 DeFi X Chain Bounty Fit
+
+### Why This Project Excels in DeFi Trading on Solana
+
+**Direct Bounty Alignment:**
+- ✅ **AMMs & Trading Infrastructure**: Implements escrow-based P2P trading with atomic swap mechanisms
+- ✅ **Transaction Simulation**: Confidential MPC computations simulate private trades before on-chain execution
+- ✅ **Priority Fee Management**: Cross-chain trading requires sophisticated fee optimization across networks
+- ✅ **DeFi Atomic Arbitrage**: Cross-chain capabilities enable arbitrage opportunities with privacy protection
+- ✅ **MEV Protection**: Privacy features inherently protect against MEV by concealing trade details
+
+**Infrastructure-Level Impact:**
+- 🔧 **Validator Integration**: Leverages Solana's high throughput for efficient confidential trading
+- 🔧 **Network Enhancement**: Demonstrates advanced privacy infrastructure using MPC networks
+- 🔧 **Core Developer Innovation**: Pushes boundaries of confidential computing on Solana
+
+**Real-World Business Cases:**
+- **Institutional OTC Trading**: Enables large-value cross-chain trades without identity revelation
+- **Privacy-First DeFi**: Attracts mainstream users concerned about surveillance
+- **Regulatory Compliance**: Public trade amounts satisfy AML while protecting identities
+- **Cross-Chain Arbitrage**: Seamless EVM ↔ Solana trading with atomic guarantees
 
 ---
 
 ## 🚨 The Problem
 
-### Institutional DeFi Adoption Barriers
+### Traditional Cross-Chain Trading Challenges
 
-1. **Privacy vs Compliance Dilemma**: Institutions cannot adopt DeFi due to the need for both privacy (GDPR, banking secrecy) and transparency (AML/KYC)
-2. **Slow Settlement Times**: Traditional banking rails take days for cross-border transfers vs instant blockchain settlement
-3. **High Cross-Border Costs**: Wire transfers and correspondent banking add significant fees
-4. **Custody and Security Risks**: Centralized exchanges pose counterparty risk for institutional capital
-5. **Regulatory Uncertainty**: Lack of compliant privacy frameworks hinders institutional participation
+1. **Identity Exposure**: Users must reveal identities for KYC/AML, creating privacy risks
+2. **Counterparty Risk**: P2P trading requires trusting unknown participants
+3. **Liquidity Fragmentation**: Assets locked in isolated blockchain networks
+4. **High Fees & Complexity**: Cross-chain bridges introduce significant costs
+5. **Privacy vs Compliance Dilemma**: Impossible to achieve both privacy and regulatory transparency
 
-### The Institutional Blockchain Gap
+### DeFi's Privacy Crisis
 
-Current solutions fail to bridge traditional finance with DeFi:
-- **Public Blockchains** = Transparent but privacy-violating for institutions
-- **Private Banking Rails** = Compliant but slow and expensive
-- **Centralized Exchanges** = Convenient but custodial and surveillance-prone
+Current DeFi exchanges face a fundamental dilemma:
+- **Public Blockchains** = Transparent but privacy-compromising
 - **Privacy Coins** = Private but limited utility and regulatory concerns
+- **Centralized Exchanges** = Convenient but custodial and surveillance-prone
 
 ---
 
 ## 💡 The Solution
 
-### Institutional Confidential DeFi Settlement Layer
+### Confidential Cross-Chain P2P Exchange
 
-A **compliant privacy framework** that enables institutions to leverage Solana's DeFi capabilities:
+A **hybrid privacy model** that combines:
 
-- **🔐 Confidential Identities**: MPC-based verification without revealing institutional identities
-- **🔒 Escrow Protection**: Non-custodial stablecoin custody with atomic settlement guarantees
-- **🌉 Cross-Border Efficiency**: Seamless stablecoin transfers across borders with instant settlement
+- **🔐 Confidential Identities**: MPC-based verification without revealing real identities
+- **🔒 Escrow Protection**: Non-custodial asset custody with atomic swap guarantees
+- **🌉 Cross-Chain Liquidity**: Seamless trading between EVM chains and Solana
 - **⚡ High Performance**: Solana's speed with Anchor framework optimization
-- **🛡️ Regulatory Compliance**: Public transfer amounts while protecting sensitive institutional data
+- **🛡️ Regulatory Compliance**: Public trade amounts while protecting participant identities
 
 ### How It Works
 
 ```
-Traditional Banking: Identity Revealed → Days to Settle → High Fees → Counterparty Risk
-Our Settlement Layer: Identity Private → Instant Settlement → Low Fees → Escrow Protected
+Traditional Exchange: Identity Revealed → Trust Required → Assets at Risk
+Our Exchange:        Identity Private → MPC Verified → Escrow Protected
 ```
-
-### Key Innovation: Hybrid Privacy Model
-- **Private**: Institutional identities and sensitive transaction metadata
-- **Public**: Transfer amounts and settlement confirmations for regulatory compliance
 
 ---
 
@@ -173,7 +157,7 @@ Our Settlement Layer: Identity Private → Instant Settlement → Low Fees → E
 - **🛡️ Security Audited**: Comprehensive test coverage (9/9 tests passing)
 
 ### 🚧 In Development
-- **🤖 AMM Bot**: Automated market making for liquidity
+- **🤖 AMM Integration**: Automated market making for enhanced liquidity
 - **🎨 Frontend Interface**: User-friendly trading dashboard
 - **📱 Mobile Support**: React Native application
 - **🔍 Advanced Analytics**: Trade pattern analysis
@@ -186,27 +170,21 @@ Our Settlement Layer: Identity Private → Instant Settlement → Low Fees → E
 
 ---
 
-## 📈 Value Proposition for Institutions
+## 📈 Value Proposition for DeFi
 
-### For Traditional Banks & Financial Institutions
-- **🔐 Compliant Privacy**: Maintain confidentiality while meeting AML/KYC requirements
-- **🏦 Secure Custody**: Enterprise-grade escrow for institutional stablecoin management
-- **🌐 Cross-Border Efficiency**: Instant settlement vs traditional banking rails
-- **� Cost Reduction**: Eliminate correspondent banking fees and settlement delays
-- **📊 Regulatory Compliance**: Public amounts for reporting, private identities for data protection
+### For Users
+- **🕵️ Privacy Protection**: Trade without revealing identity
+- **🛡️ Security**: Escrow eliminates counterparty risk
+- **💰 Cost Efficiency**: Lower fees than centralized exchanges
+- **🌍 Accessibility**: Cross-chain trading from any supported network
+- **⚡ Speed**: Solana's high throughput for instant trades
 
 ### For DeFi Ecosystem
-- **📊 Institutional Adoption**: Privacy framework enables mass institutional participation
-- **🔄 Better Liquidity**: Institutional capital flows into DeFi markets
+- **📊 Increased Adoption**: Privacy attracts mainstream users
+- **🔄 Better Liquidity**: Cross-chain access to fragmented pools
 - **🛡️ Regulatory Compliance**: Public amounts satisfy AML requirements
-- **🏦 Enterprise Ready**: Privacy with auditability for institutional clients
-- **🔗 Interoperability**: Unified settlement across traditional and decentralized systems
-
-### Market Impact
-- **🏆 First Institutional Privacy Framework**: Solves privacy-compliance dilemma
-- **💡 DeFi Innovation**: New paradigm for regulated DeFi adoption
-- **🌐 Cross-Border Revolution**: Blockchain-based international payments
-- **📈 Market Expansion**: Opens DeFi to institutional treasuries and stablecoin settlement
+- **🏦 Institutional Ready**: Privacy with auditability
+- **🔗 Interoperability**: Unified liquidity across blockchains
 
 ### Market Impact
 - **🏆 First Hybrid-Privacy P2P Exchange**: Balances privacy with compliance
@@ -267,17 +245,15 @@ Our Settlement Layer: Identity Private → Instant Settlement → Low Fees → E
 
 ### Q2 2026 (Ecosystem Expansion)
 - [ ] Multi-chain support (BSC, Polygon, Arbitrum)
-- [ ] Institutional API for enterprise integration
-- [ ] Advanced trading features (limit orders, stop-loss)
+- [ ] Institutional API
+- [ ] Advanced trading features
 - [ ] Security audit completion
-- [ ] Institutional custody solutions
 
 ### Q3 2026 (Enterprise Features)
-- [ ] OTC trading desk for large institutional trades
-- [ ] Custom token support and RWA tokenization
-- [ ] Advanced analytics dashboard for compliance
-- [ ] Regulatory compliance tools and reporting
-- [ ] Mastercard payment integration
+- [ ] OTC trading desk
+- [ ] Custom token support
+- [ ] Advanced analytics dashboard
+- [ ] Regulatory compliance tools
 
 ---
 
@@ -308,8 +284,6 @@ arcium localnet --skip-build
 # Run tests
 arcium test --skip-build
 ```
-
-
 
 ## 🧪 Testing
 
@@ -355,7 +329,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-
 ## 📞 Contact
 
 - **Project Lead**: Rahul Prasad
@@ -364,12 +337,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <p align="center">
-  <strong>Building the future of private, cross-chain DeFi</strong>
+  <strong>Building the future of private, cross-chain DeFi on Solana</strong>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/github/stars/Rahul-Prasad-07/confidential-cross-chain-exchange?style=social" alt="GitHub stars"/>
   <img src="https://img.shields.io/github/forks/Rahul-Prasad-07/confidential-cross-chain-exchange?style=social" alt="GitHub forks"/>
 </p>
-
-

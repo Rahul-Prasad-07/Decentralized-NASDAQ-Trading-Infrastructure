@@ -25,7 +25,7 @@ import * as fs from "fs";
 import * as os from "os";
 import { expect } from "chai";
 
-describe("ConfidentialCrossChainExchange", () => {
+describe("InstitutionalConfidentialDefiSettlement", () => {
   // Configure the client to use the local cluster.
   anchor.setProvider(anchor.AnchorProvider.env());
   const program = anchor.workspace
